@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+
+# Local environment files and credentials
+.env
+.env.*
+!/.env.local.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local Supabase state and seat repair tools
+/supabase/.branches/
+/supabase/.temp/
+/fix-missing-seats.mjs
+/app/(protected)/fix-seats/
+
+# Local menu photos pending redistribution clearance
+/public/photoscanteen/
+
+# TypeScript
+*.tsbuildinfo
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Vercel
+.vercel/
